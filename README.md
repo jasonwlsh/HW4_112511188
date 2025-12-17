@@ -2,7 +2,7 @@
 
 This readme provides the code and steps to reproduce my HW4 object detection results.
 
-Python 3.x is required. Install dependencies first:
+Install dependencies first:
 ```bash
 pip install -r requirements.txt
 ```
